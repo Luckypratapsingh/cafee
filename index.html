@@ -1,0 +1,379 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AK Cafe | Coffee & Food</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fffaf3;
+    color: #352218;
+}
+
+header {
+    background: #321b12;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 28px;
+    color: #e9ad65;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #e9ad65;
+}
+
+.hero {
+    min-height: 550px;
+    background: linear-gradient(#0008,#0008),
+    url('https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1600')
+    center/cover;
+    display: flex;
+    align-items: center;
+    padding: 7%;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background: #d89550;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+section {
+    padding: 70px 7%;
+}
+
+.heading {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 35px;
+    color: #693c24;
+}
+
+.about {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.about img {
+    width: 45%;
+    border-radius: 12px;
+}
+
+.about-text {
+    flex: 1;
+    line-height: 1.8;
+}
+
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 25px;
+}
+
+.menu-card {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #0002;
+    text-align: center;
+}
+
+.menu-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.menu-card h3 {
+    margin: 15px 0;
+}
+
+.price {
+    color: #a45b25;
+    font-weight: bold;
+    margin: 10px;
+}
+
+.menu-card button {
+    margin-top: 10px;
+}
+
+.offers {
+    text-align: center;
+    background: #432619;
+    color: white;
+}
+
+.offers h2 {
+    font-size: 35px;
+    color: #efb66d;
+    margin-bottom: 15px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.reviews {
+    text-align: center;
+    background: #f4e8d9;
+}
+
+.review-card {
+    background: white;
+    padding: 25px;
+    max-width: 600px;
+    margin: auto;
+    border-radius: 10px;
+    line-height: 1.8;
+}
+
+.contact {
+    text-align: center;
+    line-height: 2;
+}
+
+footer {
+    background: #321b12;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+#cart {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #321b12;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    z-index: 20;
+}
+
+@media(max-width:700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .about {
+        flex-direction: column;
+    }
+
+    .about img {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">☕ AK CAFE</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section class="hero" id="home">
+    <div>
+        <h1>Welcome To AK Cafe</h1>
+        <p>Fresh Coffee, Delicious Food & Beautiful Moments.</p>
+        <a href="#menu" class="btn">Explore Menu</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2 class="heading">About Our Cafe</h2>
+    <div class="about">
+        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800">
+        <div class="about-text">
+            <h2>Enjoy Every Sip!</h2>
+            <p>
+            Welcome to AK Cafe. We serve fresh coffee,
+            tasty snacks and delicious food.
+            Our goal is to provide a comfortable
+            environment and memorable experience
+            for every customer.
+            </p>
+            <br>
+            <p>Visit us and enjoy your favourite food!</p>
+        </div>
+    </div>
+</section>
+
+<!-- MENU -->
+<section id="menu">
+    <h2 class="heading">Our Special Menu</h2>
+
+    <div class="menu-container">
+
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500">
+            <h3>Hot Coffee</h3>
+            <p class="price">₹99</p>
+            <button class="btn" onclick="addCart('Hot Coffee',99)">Add To Cart</button>
+        </div>
+
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=500">
+            <h3>Burger</h3>
+            <p class="price">₹149</p>
+            <button class="btn" onclick="addCart('Burger',149)">Add To Cart</button>
+        </div>
+
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500">
+            <h3>Pizza</h3>
+            <p class="price">₹249</p>
+            <button class="btn" onclick="addCart('Pizza',249)">Add To Cart</button>
+        </div>
+
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500">
+            <h3>Cheese Burger</h3>
+            <p class="price">₹179</p>
+            <button class="btn" onclick="addCart('Cheese Burger',179)">Add To Cart</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- OFFER -->
+<section class="offers">
+    <h2>Special Offer!</h2>
+    <h1>Buy 1 Get 1 Free</h1>
+    <p>Enjoy Your Favourite Coffee With Friends.</p>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+    <h2 class="heading">Our Gallery</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=500">
+        <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=500">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=500">
+        <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=500">
+    </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews">
+    <h2 class="heading">Customer Reviews</h2>
+    <div class="review-card">
+        <h3>⭐⭐⭐⭐⭐</h3>
+        <p>"Amazing coffee and delicious food.
+        The atmosphere is very beautiful."</p>
+        <h4>- Happy Customer</h4>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <h2 class="heading">Contact Us</h2>
+    <p>📍 Address: Your Cafe Address</p>
+    <p>📞 Phone: +91 9876543210</p>
+    <p>✉ Email: akcafe@gmail.com</p>
+    <p>🕒 Opening Hours: 9 AM - 10 PM</p>
+    <br>
+    <a class="btn" href="tel:+919876543210">Call Now</a>
+</section>
+
+<div id="cart">
+    🛒 Cart: <span id="count">0</span>
+    <br>
+    Total: ₹<span id="total">0</span>
+</div>
+
+<footer>
+    <h2>☕ AK CAFE</h2>
+    <p>Fresh Coffee | Delicious Food | Happy Moments</p>
+    <p>© 2026 AK Cafe. All Rights Reserved.</p>
+</footer>
+
+<script>
+let count = 0;
+let total = 0;
+
+function addCart(name, price) {
+    count++;
+    total += price;
+
+    document.getElementById("count").innerText = count;
+    document.getElementById("total").innerText = total;
+
+    alert(name + " Added To Cart!");
+}
+</script>
+
+</body>
+</html>
